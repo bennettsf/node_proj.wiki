@@ -1,6 +1,6 @@
 ## Handling Query Strings in Express
 
-[Here is the code I used for dynamic route paths](https://github.com/bennettsf/node_proj/blob/master/express_query_strings.js)
+[Here is the code I used for query strings](https://github.com/bennettsf/node_proj/blob/master/express_query_strings.js)
 
 1. I began by creating a new file in my node_proj directory called `express_query_strings.js` which will be the main file I run with node to start the server.
 2. Then I setup my express server with the following code: 
