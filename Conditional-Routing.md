@@ -1,5 +1,7 @@
 ## Implementing Conditional Routing in an Express NodeJS Server
 
+[Here is the code I used for conditional routing](https://github.com/bennettsf/node_proj/blob/master/express_conditional_routing.js)
+
 1. I began by creating a new file in my node_proj directory called `express_conditional_routing.js` which will be the main file I run with node to start the server.
 2. Then I setup my express server with the following code: 
 
