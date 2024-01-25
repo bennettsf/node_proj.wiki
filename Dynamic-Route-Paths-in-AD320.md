@@ -17,7 +17,7 @@
 
 5. Lastly, I add a listener to tell me when the server has started successfully upon using the `node express_dynamic_routes.js` CLI command.
 
-Dynamic route paths are used to handle variable data within the URL. An example would be a blog website where each blog post had a unique ID, then we could use something like `/blog/:postID`.
+Dynamic route paths are used to handle variable data within the URL. An example would be a blog website where each blog post had a unique ID. The URL would look something like `/blog/:postID`.
 
 Here's a GIF of the dynamic route in action:
 
