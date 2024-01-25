@@ -1,6 +1,6 @@
 ## Implementing Regular Expressions in Express Route Paths
 
-[Here is the code I used for conditional routing](https://github.com/bennettsf/node_proj/blob/master/express_regex.js)
+[Here is the code I used for regex route paths](https://github.com/bennettsf/node_proj/blob/master/express_regex.js)
 
 1. I began by creating a new file in my node_proj directory called `express_regex.js` which will be the main file I run with node to start the server.
 2. Then I setup my express server with the following code: 
