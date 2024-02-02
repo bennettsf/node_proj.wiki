@@ -40,3 +40,13 @@ if (!response.ok) {
 ![breedSelect](https://i.imgur.com/suOUMli.gif)
 
 ## Part 5: Working With Dog [Groups](https://github.com/bennettsf/node_proj/blob/master/dogAPI/dogGroups.html) and [Facts](https://github.com/bennettsf/node_proj/blob/master/dogAPI/dogFacts.html)
+
+1. I began by creating `dogFacts.html` which was easy to implement based off how the API works by retrieving a random dog fact every time the endpoint is accessed.
+
+2. The setup uses a button that calls our anyc fetch function `fetchDogFact()`. Every time the button is pressed, a random dog fact appears:
+
+![dogFacts](https://i.imgur.com/mACmz4U.gif)
+
+3. Then I setup an html page to handle the dog groups API fetch. This one was a little harder to set up but I was able to produce a list of every dog group available as well as the breed IDs that align with each group:
+
+![breedGroups](https://i.imgur.com/4WWihNH.gif)
