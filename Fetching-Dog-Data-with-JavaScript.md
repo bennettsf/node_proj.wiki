@@ -1,4 +1,4 @@
-# Using Dog API Endpoints to Fetch Dog Data
+# Using Dog API Endpoints to Fetch Dog Data: [https://github.com/bennettsf/node_proj/tree/master/dogAPI](https://github.com/bennettsf/node_proj/tree/master/dogAPI)
 
 ## Part 1: [Basic Fetch Request](https://github.com/bennettsf/node_proj/blob/master/dogAPI/dogBreedList.js)
 
