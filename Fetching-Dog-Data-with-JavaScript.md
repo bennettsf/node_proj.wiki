@@ -7,7 +7,7 @@
 
 ![breeds](https://i.imgur.com/aVuM1CV.png)
 
-## Part 2: Handling Responses
+## Part 2: [Handling Responses](https://github.com/bennettsf/node_proj/blob/master/dogAPI/dogBreedList.js)
 
 1. I implemented the following error handling to the above JavaScript file with a try/catch statement wrapping the fetch statement as well as a response check below it: 
 ```
@@ -19,7 +19,7 @@ if (!response.ok) {
 
 ![htmlstuff](https://i.imgur.com/cfzHvP6.png)
 
-## Part 3: Displaying Detailed Breed Information
+## Part 3: [Displaying Detailed Breed Information](https://github.com/bennettsf/node_proj/blob/master/dogAPI/breedID.js)
 
 1. Similar to the first two, I begin with a simple fetch/json call, however I setup a dynamic address `/dogbreeds/:dogid` and use `req.params['dogid']` to capture the client typed URL.
 
@@ -28,3 +28,15 @@ if (!response.ok) {
 3. if the ID exists, I create an HTML string of the available json data and send it to the page using `res.send()`
 
 ![breedID](https://i.imgur.com/UtSvEEz.gif)
+
+## Part 4: [Interactive Breed Selection](https://github.com/bennettsf/node_proj/blob/master/dogAPI/dogListSelect.html)
+
+1. For this part, I decided to create my fetch requests within an HTML file as I felt it would be easier to create the elements I can could use as select options for the breed.
+
+2. After fetching the API endpoint, I looped through each breed, creating a select option element for each one that will load when the page is reached.
+
+3. Depending on which breed was chosen, I made a function to display the breed info as long as it was valid and part of the json data.
+
+![breedSelect](https://i.imgur.com/suOUMli.gif)
+
+## Part 5: Working With Dog [Groups](https://github.com/bennettsf/node_proj/blob/master/dogAPI/dogGroups.html) and [Facts](https://github.com/bennettsf/node_proj/blob/master/dogAPI/dogFacts.html)
